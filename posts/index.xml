@@ -6,7 +6,7 @@
     <description>Recent content in Posts on essence</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 20 Feb 2026 04:14:10 +1100</lastBuildDate><atom:link href="https://essence.gg/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 30 Jul 2026 22:51:42 +1000</lastBuildDate><atom:link href="https://essence.gg/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>noxary evija</title>
       <link>https://essence.gg/2021/evija/</link>
@@ -17,13 +17,28 @@
     </item>
     
     <item>
+      <title>pesante vs optimum</title>
+      <link>https://essence.gg/2026/pesante/</link>
+      <pubDate>Thu, 30 Jul 2026 22:51:42 +1000</pubDate>
+      
+      <guid>https://essence.gg/2026/pesante/</guid>
+      <description>Your browser does not support the audio element.
+Your browser does not support the audio element.
+stereo recording setupwith pair of cm4s </description>
+    </item>
+    
+    <item>
       <title>mp700 aaaaa</title>
       <link>https://essence.gg/2026/mp700/</link>
       <pubDate>Fri, 20 Feb 2026 04:14:10 +1100</pubDate>
       
       <guid>https://essence.gg/2026/mp700/</guid>
       <description>track a: Your browser does not support the audio element.
-track b: Your browser does not support the audio element.</description>
+track b: Your browser does not support the audio element.
+track c: -riaa -norm (alternate take) Your browser does not support the audio element.
+track d: -riaa Your browser does not support the audio element.
+reveal resultstrack a is oc9xml and b is mp700
+track c &amp;amp; d is a seperate take of the same track but with riaa disabled.</description>
     </item>
     
   </channel>

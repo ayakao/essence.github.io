@@ -14,7 +14,11 @@
       
       <guid>https://essence.gg/2026/mp700/</guid>
       <description>track a: Your browser does not support the audio element.
-track b: Your browser does not support the audio element.</description>
+track b: Your browser does not support the audio element.
+track c: -riaa -norm (alternate take) Your browser does not support the audio element.
+track d: -riaa Your browser does not support the audio element.
+reveal resultstrack a is oc9xml and b is mp700
+track c &amp;amp; d is a seperate take of the same track but with riaa disabled.</description>
     </item>
     
   </channel>
